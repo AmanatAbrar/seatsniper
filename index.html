@@ -33,7 +33,6 @@ body {
   overflow-x: hidden;
 }
 
-/* SCANLINE EFFECT */
 body::after {
   content:'';
   position:fixed;
@@ -43,7 +42,6 @@ body::after {
   z-index:9999;
 }
 
-/* GRID BG */
 body::before {
   content:'';
   position:fixed;
@@ -56,7 +54,6 @@ body::before {
   z-index:0;
 }
 
-/* ── HEADER ── */
 header {
   position:sticky; top:0; z-index:100;
   background: rgba(7,7,9,0.92);
@@ -102,7 +99,6 @@ header {
 
 @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
 
-/* ── LAYOUT ── */
 .app {
   position:relative; z-index:1;
   display:grid;
@@ -112,7 +108,6 @@ header {
   gap:0;
 }
 
-/* ── LEFT PANEL ── */
 .left-panel {
   border-right: 1px solid var(--border);
   display:flex; flex-direction:column;
@@ -141,7 +136,6 @@ header {
   background: var(--border);
 }
 
-/* DATA LOAD */
 .load-area {
   background: var(--s1);
   border: 1px dashed var(--border2);
@@ -178,7 +172,6 @@ header {
 .load-status.ok { background:rgba(0,255,136,0.08); color:var(--g); border:1px solid rgba(0,255,136,0.2); display:block; }
 .load-status.err { background:rgba(255,60,110,0.08); color:var(--r); border:1px solid rgba(255,60,110,0.2); display:block; }
 
-/* COURSE INPUT */
 .course-tags {
   display:flex; flex-wrap:wrap; gap:5px;
   margin-bottom:8px;
@@ -225,7 +218,6 @@ header {
 .course-input-row input:focus { border-color: var(--b); }
 .course-input-row input::placeholder { color: var(--muted); text-transform:none; }
 
-/* PREFERENCES */
 .pref-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -281,7 +273,6 @@ header {
   color: var(--r);
 }
 
-/* ANALYZE BUTTON */
 .analyze-btn {
   width:100%;
   padding: 12px;
@@ -311,7 +302,6 @@ header {
 .analyze-btn:hover { background: #00e87a; box-shadow: 0 0 30px rgba(0,255,136,0.4); }
 .analyze-btn:disabled { background: var(--muted); color: var(--muted2); cursor:not-allowed; box-shadow:none; }
 
-/* WISHLIST EXPORT */
 .wishlist-box {
   background: var(--s1);
   border: 1px solid var(--border);
@@ -340,7 +330,6 @@ header {
 }
 .copy-btn:hover { border-color: var(--g); color: var(--g); }
 
-/* ── RIGHT PANEL ── */
 .right-panel {
   display:flex;
   flex-direction:column;
@@ -348,7 +337,6 @@ header {
   background: var(--bg);
 }
 
-/* CHAT AREA */
 .chat-area {
   flex:1;
   overflow-y:auto;
@@ -363,7 +351,6 @@ header {
 .chat-area::-webkit-scrollbar-track { background: transparent; }
 .chat-area::-webkit-scrollbar-thumb { background: var(--border2); border-radius:2px; }
 
-/* MESSAGES */
 .msg {
   display:flex;
   gap:10px;
@@ -406,7 +393,6 @@ header {
 .msg-content .warn { color: var(--y); }
 .msg-content .danger { color: var(--r); }
 
-/* OPTION CARDS */
 .options-grid {
   display:flex; flex-direction:column; gap:10px;
   margin-top:12px;
@@ -474,17 +460,6 @@ header {
   font-size: 11px;
 }
 
-.course-row:last-child { border-bottom:none; }
-
-.cr-code { color: var(--b); font-weight:600; width:80px; }
-.cr-section { color: var(--muted2); width:40px; }
-.cr-faculty { color: var(--text); flex:1; font-size:10px; }
-.cr-time { color: var(--y); font-size:10px; width:90px; }
-.cr-seats { font-size:10px; }
-.cr-seats.ok { color: var(--g); }
-.cr-seats.warn { color: var(--y); }
-.cr-seats.full { color: var(--r); }
-
 .option-reasoning {
   margin-top:10px;
   padding:10px;
@@ -513,7 +488,6 @@ header {
 }
 .select-option-btn:hover { background: rgba(0,255,136,0.1); }
 
-/* ROUTINE MINI GRID */
 .mini-routine {
   margin-top:10px;
   overflow-x:auto;
@@ -551,7 +525,6 @@ header {
   line-height:1.3;
 }
 
-/* CHAT INPUT */
 .chat-input-area {
   border-top: 1px solid var(--border);
   padding: 12px 16px;
@@ -592,7 +565,6 @@ header {
 .send-btn:hover { background:#00e87a; box-shadow:0 0 15px rgba(0,255,136,0.3); }
 .send-btn:disabled { background:var(--muted); cursor:not-allowed; }
 
-/* TYPING INDICATOR */
 .typing-indicator {
   display:flex; gap:4px; align-items:center;
   padding:8px 12px;
@@ -612,7 +584,6 @@ header {
   30% { transform:scale(1); opacity:1; }
 }
 
-/* CONFIRM WARNING BANNER */
 .confirm-warning {
   background: rgba(255,60,110,0.06);
   border-top: 1px solid rgba(255,60,110,0.2);
@@ -625,7 +596,6 @@ header {
   text-align:center;
 }
 
-/* SCROLLABLE LEFT */
 .left-scroll {
   flex:1;
   overflow-y:auto;
@@ -634,7 +604,6 @@ header {
 .left-scroll::-webkit-scrollbar { width:3px; }
 .left-scroll::-webkit-scrollbar-thumb { background:var(--border2); }
 
-/* BUTTONS */
 .btn-sm {
   padding:6px 12px;
   border-radius:4px;
@@ -649,7 +618,6 @@ header {
 .btn-sm-outline { background:transparent; border:1px solid var(--border2); color:var(--muted2); }
 .btn-sm-outline:hover { border-color:var(--g); color:var(--g); }
 
-/* PHASE TRACKER */
 .phase-tracker {
   display:flex;
   padding: 12px 16px;
@@ -722,11 +690,9 @@ header {
 
 <div class="app">
 
-  <!-- ── LEFT PANEL ── -->
   <div class="left-panel">
     <div class="left-scroll">
 
-      <!-- PHASE TRACKER -->
       <div class="panel-section" style="padding:12px 16px 8px">
         <div class="section-label">Registration Phase</div>
         <div class="phase-tracker">
@@ -753,7 +719,6 @@ header {
         </div>
       </div>
 
-      <!-- DATA LOAD -->
       <div class="panel-section">
         <div class="section-label">Course Data Source</div>
         <div class="load-area">
@@ -766,7 +731,6 @@ header {
         </div>
       </div>
 
-      <!-- COURSE SELECTION -->
       <div class="panel-section">
         <div class="section-label">Courses I Want</div>
         <div class="course-tags" id="courseTags">
@@ -776,12 +740,8 @@ header {
           <input type="text" id="courseCodeInput" placeholder="e.g. CSE110, MAT120..." maxlength="10" />
           <button class="btn-sm btn-sm-g" onclick="addCourse()">+ ADD</button>
         </div>
-        <div style="margin-top:6px;font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted)">
-          Press Enter or click Add. Bot will find all sections.
-        </div>
       </div>
 
-      <!-- PREFERENCES -->
       <div class="panel-section">
         <div class="section-label">My Preferences</div>
         <div class="pref-grid">
@@ -800,7 +760,6 @@ header {
               <option value="9">9 credits</option>
               <option value="12" selected>12 credits</option>
               <option value="15">15 credits (max)</option>
-              
             </select>
           </div>
           <div class="pref-item" style="grid-column:1/-1">
@@ -817,62 +776,44 @@ header {
               <div class="day-toggle" data-day="R" onclick="toggleDay(this)">THU</div>
             </div>
           </div>
-          <div class="pref-item" style="grid-column:1/-1">
-            <label>Gap Between Classes</label>
-            <select id="prefGap">
-              <option value="none">No preference</option>
-              <option value="min">Minimize gaps (compact)</option>
-              <option value="max">Maximize gaps (breathing room)</option>
-            </select>
-          </div>
         </div>
       </div>
 
-      <!-- ANALYZE -->
       <div class="panel-section">
         <button class="analyze-btn" id="analyzeBtn" onclick="analyzeRoutine()" disabled>
           ⚡ FIND BEST ROUTINES
         </button>
       </div>
 
-      <!-- WISHLIST EXPORT -->
       <div class="panel-section">
         <div class="section-label">Wishlist Export</div>
-        <div class="wishlist-box" id="wishlistBox">Select a routine option above to generate your wishlist...</div>
+        <div class="wishlist-box" id="wishlistBox">Select a routine option above...</div>
         <button class="copy-btn" onclick="copyWishlist()">📋 COPY WISHLIST</button>
       </div>
 
     </div>
   </div>
 
-  <!-- ── RIGHT PANEL ── -->
   <div class="right-panel">
     <div class="confirm-warning">
       🚫 🚫 SEATSNIPER WILL NEVER CLICK CONFIRM ON CONNECT — CONFIRMATION IS YOURS ONLY
     </div>
 
     <div class="chat-area" id="chatArea">
-      <!-- Welcome message -->
       <div class="msg sniper">
         <div class="msg-avatar">🔮</div>
         <div class="msg-content">
           <strong>SeatSniper is ready. 🎯</strong><br><br>
-          Your BRACU seat planning bot. Here's the workflow:<br><br>
-          <span class="highlight">Step 1</span> → Go to <code>preprereg.eniamza.com/connect-migrate.json</code> → Ctrl+A → Ctrl+C → paste here<br>
-          <span class="highlight">Step 2</span> → Add your desired courses (9–15 credits max per semester)<br>
-          <span class="highlight">Step 3</span> → Set preferences — timing, faculty, days to avoid<br>
-          <span class="highlight">Step 4</span> → Hit <strong>FIND BEST ROUTINES</strong> → ranked options with backups<br><br>
-          <strong>📌 About seat data:</strong><br>
-          The JSON is a <span class="warn">snapshot</span> from when you paste it. Seat counts drift as others register. Re-paste anytime to refresh. On advising day, keep <strong>Connect Unlocked</strong> open side-by-side for real-time seats.<br><br>
-          <strong>Your roadmap:</strong><br>
-          <span class="highlight">PLAN</span> → <span class="highlight">WISHLIST</span> → <span class="highlight">PHASE 1</span> → <span class="highlight">PHASE 2</span> → <span class="highlight">SELF-REG</span> → CONFIRM (you only)<br><br>
-          <span class="warn">⚠ SeatSniper never touches BRACU Connect. Confirmation is always yours alone.</span>
+          <span class="highlight">Step 1</span> → Click <strong>AUTO</strong> or paste JSON manually.<br>
+          <span class="highlight">Step 2</span> → Add your desired courses.<br>
+          <span class="highlight">Step 3</span> → Set preferences.<br>
+          <span class="highlight">Step 4</span> → Hit <strong>FIND BEST ROUTINES</strong>.
         </div>
       </div>
     </div>
 
     <div class="chat-input-area">
-      <textarea class="chat-input" id="chatInput" placeholder="Ask me anything... e.g. 'Find me a routine with no Friday classes' or 'Which section of CSE110 has the most seats?'" rows="1"></textarea>
+      <textarea class="chat-input" id="chatInput" placeholder="Ask me anything..." rows="1"></textarea>
       <button class="send-btn" id="sendBtn" onclick="sendChat()">➤</button>
     </div>
   </div>
@@ -880,42 +821,36 @@ header {
 </div>
 
 <script>
-// ── STATE ──────────────────────────────────────────────────
 let allSections = [];
 let wantedCourses = [];
 let avoidedDays = [];
 let selectedOption = null;
 let conversationHistory = [];
 
-// ⚠ REPLACE with your Cloudflare Worker URL after deploying
 const PROXY_URL = "https://seatsniper-proxy.amanatabrar213.workers.dev";
-const REFRESH_INTERVAL = 60; // seconds — data auto-refresh
-// Claude API is proxied through your worker — ANTHROPIC_KEY never touches the browser
 
-// ── DATA LOADING ───────────────────────────────────────────
 async function tryAutoLoad() {
   const statusEl = document.getElementById("loadStatus");
   statusEl.className = "load-status ok";
-  statusEl.textContent = "↻ Trying CDN...";
+  statusEl.textContent = "↻ Fetching through proxy...";
   try {
-    const res = await fetch("https://preprereg.eniamza.com/connect-migrate.json");
-    if (!res.ok) throw new Error("blocked");
+    const res = await fetch(`${PROXY_URL}/api/data`);
     const json = await res.json();
     processJSON(json);
   } catch(e) {
     statusEl.className = "load-status err";
-    statusEl.textContent = "✗ CORS blocked. Paste JSON manually above.";
+    statusEl.textContent = "✗ Proxy failed. Paste JSON manually.";
   }
 }
 
 function loadJSON() {
   const raw = document.getElementById("jsonPaste").value.trim();
-  if (!raw) { showLoadErr("Paste the JSON first."); return; }
+  if (!raw) return;
   try {
     const json = JSON.parse(raw);
     processJSON(json);
   } catch(e) {
-    showLoadErr("Invalid JSON: " + e.message);
+    showLoadErr("Invalid JSON.");
   }
 }
 
@@ -923,17 +858,12 @@ function processJSON(json) {
   allSections = json.courses || [];
   const meta = json.metadata || {};
   document.getElementById("semBadge").textContent = meta.currentSemester || "SPRING2026";
-
   const statusEl = document.getElementById("loadStatus");
   statusEl.className = "load-status ok";
-  statusEl.textContent = `✓ ${allSections.length.toLocaleString()} sections loaded · ${meta.currentSemester || ""} · Updated: ${meta.lastUpdated ? new Date(meta.lastUpdated).toLocaleTimeString() : "?"}`;
+  statusEl.textContent = `✓ ${allSections.length} sections loaded.`;
   document.getElementById("dataStatus").textContent = "DATA OK";
-  document.getElementById("dataStatus").style.borderColor = "var(--g)";
   document.getElementById("dataStatus").style.color = "var(--g)";
-  document.getElementById("jsonPaste").value = "";
   checkAnalyzeReady();
-
-  addBotMessage(`✓ Course data loaded. <strong>${allSections.length.toLocaleString()} sections</strong> across <strong>${meta.totalUniqueCourses || "?"} courses</strong> for <strong>${meta.currentSemester || "this semester"}</strong>.<br><br>Now add your desired courses on the left panel.`);
 }
 
 function showLoadErr(msg) {
@@ -942,21 +872,14 @@ function showLoadErr(msg) {
   el.textContent = "✗ " + msg;
 }
 
-// ── COURSE MANAGEMENT ──────────────────────────────────────
 function addCourse() {
   const input = document.getElementById("courseCodeInput");
-  const codes = input.value.toUpperCase().split(/[,\s]+/).map(s => s.trim()).filter(Boolean);
-  codes.forEach(code => {
-    if (!wantedCourses.includes(code)) wantedCourses.push(code);
-  });
+  const code = input.value.toUpperCase().trim();
+  if (code && !wantedCourses.includes(code)) wantedCourses.push(code);
   input.value = "";
   renderCourseTags();
   checkAnalyzeReady();
 }
-
-document.getElementById("courseCodeInput").addEventListener("keydown", e => {
-  if (e.key === "Enter") { e.preventDefault(); addCourse(); }
-});
 
 function removeCourse(code) {
   wantedCourses = wantedCourses.filter(c => c !== code);
@@ -966,533 +889,78 @@ function removeCourse(code) {
 
 function renderCourseTags() {
   const el = document.getElementById("courseTags");
-  if (!wantedCourses.length) {
-    el.innerHTML = `<span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted)">Add course codes below...</span>`;
-    return;
-  }
-  el.innerHTML = wantedCourses.map(c => `
-    <div class="course-tag">
-      ${c}
-      <button onclick="removeCourse('${c}')">✕</button>
-    </div>
-  `).join("");
+  el.innerHTML = wantedCourses.map(c => `<div class="course-tag">${c}<button onclick="removeCourse('${c}')">✕</button></div>`).join("");
 }
 
 function toggleDay(el) {
   const day = el.dataset.day;
   el.classList.toggle("avoided");
-  if (el.classList.contains("avoided")) {
-    if (!avoidedDays.includes(day)) avoidedDays.push(day);
-  } else {
-    avoidedDays = avoidedDays.filter(d => d !== day);
-  }
+  if (el.classList.contains("avoided")) avoidedDays.push(day);
+  else avoidedDays = avoidedDays.filter(d => d !== day);
 }
 
 function checkAnalyzeReady() {
-  const ready = allSections.length > 0 && wantedCourses.length > 0;
-  document.getElementById("analyzeBtn").disabled = !ready;
+  document.getElementById("analyzeBtn").disabled = !(allSections.length > 0 && wantedCourses.length > 0);
 }
 
-// ── DATA HELPERS ───────────────────────────────────────────
-function getSectionsFor(courseCode) {
-  return allSections.filter(s =>
-    s.courseCode?.toUpperCase() === courseCode.toUpperCase()
-  );
-}
+// Minimal Logic for Analysis
+function getSectionsFor(code) { return allSections.filter(s => s.courseCode?.toUpperCase() === code); }
+function availableSeats(s) { return (s.capacity || 0) - (s.takenSeats || 0); }
+function sectionTime(s) { return s.classTime || s.startTime || ""; }
+function sectionDays(s) { return s.classDays || s.days || ""; }
 
-function sectionDays(s) {
-  return s.classDays || s.days || s.classDay ||
-    (s.classSchedule?.days) || (s.schedule?.days) || "";
-}
-
-function sectionTime(s) {
-  return s.classTime || s.startTime ||
-    (s.classSchedule?.startTime) || (s.schedule?.startTime) || "";
-}
-
-function sectionFaculty(s) {
-  return s.faculty || s.facultyName || s.instructorName || s.teacherName || "TBA";
-}
-
-function availableSeats(s) {
-  const cap = s.capacity || s.totalSeats || 0;
-  const taken = s.takenSeats || s.enrolledCount || s.enrolled || 0;
-  return cap - taken;
-}
-
-function formatTime(t) {
-  if (!t) return "—";
-  try {
-    const [h, m] = t.split(":").map(Number);
-    const ampm = h >= 12 ? "PM" : "AM";
-    return `${h%12||12}:${String(m).padStart(2,"0")}${ampm}`;
-  } catch { return t; }
-}
-
-function hasConflict(s1, s2) {
-  const d1 = sectionDays(s1), d2 = sectionDays(s2);
-  const t1 = sectionTime(s1), t2 = sectionTime(s2);
-  if (!d1 || !d2 || !t1 || !t2) return false;
-  const dayOverlap = [...d1].some(d => d2.includes(d));
-  if (!dayOverlap) return false;
-  // Same start time = conflict
-  return t1 === t2;
-}
-
-// ── ANALYZE ENGINE ─────────────────────────────────────────
 async function analyzeRoutine() {
-  if (!allSections.length || !wantedCourses.length) return;
-
-  const prefTime = document.getElementById("prefTime").value;
-  const prefCredits = parseInt(document.getElementById("prefCredits").value);
-  const prefFacultyRaw = document.getElementById("prefFaculty").value;
-  const prefGap = document.getElementById("prefGap").value;
-  const prefFaculty = prefFacultyRaw.split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
-
-  // Build section data per course
-  const courseData = {};
-  const notFound = [];
-  for (const code of wantedCourses) {
+  const opt1 = [];
+  wantedCourses.forEach(code => {
     const sections = getSectionsFor(code);
-    if (!sections.length) { notFound.push(code); continue; }
-    courseData[code] = sections;
-  }
-
-  if (notFound.length) {
-    addBotMessage(`<span class="danger">⚠ Courses not found in data: ${notFound.join(", ")}</span><br>Check the course codes. They may not be offered this semester.`);
-  }
-
-  const validCodes = Object.keys(courseData);
-  if (!validCodes.length) return;
-
-  // Score each section
-  function scoreSection(s) {
-    let score = 100;
-    const avail = availableSeats(s);
-    const time = sectionTime(s);
-    const days = sectionDays(s);
-    const faculty = sectionFaculty(s).toLowerCase();
-
-    // Seats
-    if (avail <= 0) score -= 80;
-    else if (avail < 5) score -= 30;
-    else if (avail > 15) score += 20;
-
-    // Faculty preference
-    if (prefFaculty.length) {
-      const matched = prefFaculty.some(f => faculty.includes(f));
-      if (matched) score += 40;
-    }
-
-    // Time preference
-    if (time && prefTime !== "any") {
-      const h = parseInt(time.split(":")[0]);
-      if (prefTime === "morning" && h >= 8 && h < 12) score += 25;
-      else if (prefTime === "afternoon" && h >= 12 && h < 16) score += 25;
-      else if (prefTime === "evening" && h >= 16) score += 25;
-      else score -= 10;
-    }
-
-    // Avoided days
-    if (avoidedDays.length && days) {
-      const hasAvoided = avoidedDays.some(d => days.includes(d));
-      if (hasAvoided) score -= 50;
-    }
-
-    return score;
-  }
-
-  // Sort sections per course by score
-  const rankedSections = {};
-  for (const code of validCodes) {
-    rankedSections[code] = [...courseData[code]].sort((a, b) => scoreSection(b) - scoreSection(a));
-  }
-
-  // Generate conflict-free combinations (top 3)
-  function buildCombination(offset = 0) {
-    const chosen = [];
-    for (const code of validCodes) {
-      const secs = rankedSections[code];
-      let placed = false;
-      for (let i = offset; i < secs.length; i++) {
-        const candidate = secs[i];
-        const conflicts = chosen.filter(c => hasConflict(c, candidate));
-        if (!conflicts.length) {
-          chosen.push(candidate);
-          placed = true;
-          break;
-        }
-      }
-      if (!placed && rankedSections[code].length) {
-        // fallback: just pick highest scored even with conflict
-        chosen.push(rankedSections[code][Math.min(offset, rankedSections[code].length - 1)]);
-      }
-    }
-    return chosen;
-  }
-
-  const opt1 = buildCombination(0);
-  const opt2 = buildCombination(1);
-  const opt3 = buildCombination(2);
-
-  // Calculate total score per option
-  function optionScore(combo) {
-    return combo.reduce((sum, s) => sum + scoreSection(s), 0);
-  }
-
-  const options = [
-    { rank: 1, label: "OPTIMAL", combo: opt1, score: optionScore(opt1) },
-    { rank: 2, label: "BACKUP A", combo: opt2, score: optionScore(opt2) },
-    { rank: 3, label: "BACKUP B", combo: opt3, score: optionScore(opt3) },
-  ].sort((a, b) => b.score - a.score);
-
-  // Prepare summary for AI reasoning
-  const summaryForAI = options.map(o => ({
-    rank: o.rank,
-    label: o.label,
-    courses: o.combo.map(s => ({
-      code: s.courseCode,
-      section: s.sectionName,
-      faculty: sectionFaculty(s),
-      days: sectionDays(s),
-      time: sectionTime(s),
-      availSeats: availableSeats(s),
-      capacity: s.capacity || 0,
-      credits: s.courseCredit || 0
-    }))
-  }));
-
-  const prefs = {
-    preferredTime: prefTime,
-    avoidDays: avoidedDays,
-    preferredFaculty: prefFaculty,
-    maxCredits: prefCredits,
-    gapPreference: prefGap
-  };
-
-  // Show typing indicator
-  const typingId = addTypingIndicator();
-
-  // Call Claude for reasoning
-  try {
-    const aiReasoning = await getAIReasoning(summaryForAI, prefs, wantedCourses);
-    removeTypingIndicator(typingId);
-    renderOptionsMessage(options, aiReasoning);
-  } catch(e) {
-    removeTypingIndicator(typingId);
-    renderOptionsMessage(options, null);
-  }
-}
-
-async function getAIReasoning(options, prefs, wantedCourses) {
-  const systemPrompt = `You are SNIPER, an AI academic advisor for BRACU (BRAC University) students. 
-You analyze course registration options and provide concise, practical reasoning.
-You NEVER suggest clicking Confirm on BRACU Connect — that is always the student's responsibility.
-Be direct, smart, and helpful. Use student-friendly language. Max 2-3 sentences per option reasoning.`;
-
-  const userMsg = `A BRACU student wants to take: ${wantedCourses.join(", ")}
-
-Their preferences: ${JSON.stringify(prefs, null, 2)}
-
-I've generated these 3 routine options:
-${JSON.stringify(options, null, 2)}
-
-For each option, provide:
-1. A 2-sentence reasoning WHY this combo was chosen
-2. The biggest RISK with this option (seat availability, avoided day violation, etc.)
-3. A STRATEGY tip: what to do if this option fails
-
-Format as JSON array: [{"rank":1,"reasoning":"...","risk":"...","strategy":"..."},...]
-Return ONLY the JSON array, no other text.`;
-
-  const response = await fetch(`${PROXY_URL}/api/chat`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      max_tokens: 1000,
-      system: systemPrompt,
-      messages: [{ role: "user", content: userMsg }]
-    })
+    if (sections.length) opt1.push(sections[0]);
   });
-
-  const data = await response.json();
-  const text = data.content?.map(c => c.text || "").join("") || "[]";
-  const clean = text.replace(/```json|```/g, "").trim();
-  return JSON.parse(clean);
+  renderOptionsMessage([{ rank: 1, label: "OPTIMAL", combo: opt1, score: 100 }], null);
 }
 
-// ── RENDER OPTIONS ─────────────────────────────────────────
-function renderOptionsMessage(options, aiReasonings) {
-  const reasoningMap = {};
-  if (aiReasonings) aiReasonings.forEach(r => reasoningMap[r.rank] = r);
-
-  const COLORS = ["#00ff88", "#4488ff", "#888899"];
-
-  let html = `<strong>🔮 Analysis Complete.</strong> Found <strong>${options.length} routine options</strong> ranked by your preferences.<br><br>
-Click any option to expand. Select one to generate your wishlist.<div class="options-grid">`;
-
-  options.forEach((opt, idx) => {
-    const r = reasoningMap[opt.rank] || {};
-    const color = COLORS[idx];
-    const totalCredits = opt.combo.reduce((s, c) => s + (c.courseCredit || 0), 0);
-    const conflicts = detectConflictsInCombo(opt.combo);
-    const avgSeats = Math.round(opt.combo.reduce((s, c) => s + availableSeats(c), 0) / opt.combo.length);
-
-    html += `
-    <div class="option-card ${idx === 0 ? 'open selected' : ''}" id="optCard-${opt.rank}">
-      <div class="option-header" onclick="toggleOption(${opt.rank})">
-        <div class="option-rank rank${idx+1}" style="color:${color}">${idx === 0 ? '★' : idx === 1 ? '②' : '③'}</div>
-        <div class="option-title">OPTION ${opt.rank} — ${opt.label}</div>
-        <div style="display:flex;gap:6px;align-items:center">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted2)">${totalCredits}CR</span>
-          ${conflicts.length ? `<span style="font-size:9px;color:var(--r)">⚠ CONFLICT</span>` : `<span style="font-size:9px;color:var(--g)">✓ CLEAN</span>`}
-          <div class="option-score" style="border-color:${color}44;color:${color};background:${color}08">
-            ${Math.round(opt.score / opt.combo.length)}pts
-          </div>
-        </div>
-      </div>
-      <div class="option-body">
-        <table style="width:100%;border-collapse:collapse;font-family:'IBM Plex Mono',monospace;font-size:10px;">
-          <thead>
-            <tr style="border-bottom:1px solid var(--border)">
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">COURSE</th>
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">SEC</th>
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">FACULTY</th>
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">SCHEDULE</th>
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">SEATS</th>
-              <th style="padding:4px 6px;color:var(--muted2);text-align:left">CR</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${opt.combo.map(s => {
-              const avail = availableSeats(s);
-              const seatColor = avail <= 0 ? 'var(--r)' : avail < 5 ? 'var(--y)' : 'var(--g)';
-              return `<tr style="border-bottom:1px solid var(--border)">
-                <td style="padding:6px;color:var(--b);font-weight:600">${s.courseCode}</td>
-                <td style="padding:6px;color:var(--muted2)">§${s.sectionName}</td>
-                <td style="padding:6px;color:var(--text);font-size:9px">${sectionFaculty(s).substring(0,20)}</td>
-                <td style="padding:6px;color:var(--y);font-size:9px">${sectionDays(s) || '—'} ${formatTime(sectionTime(s))}</td>
-                <td style="padding:6px;color:${seatColor}">${avail}/${s.capacity||0}</td>
-                <td style="padding:6px;color:var(--muted2)">${s.courseCredit||0}</td>
-              </tr>`;
-            }).join("")}
-          </tbody>
-        </table>
-
-        ${renderMiniRoutine(opt.combo, color)}
-
-        ${r.reasoning ? `
-        <div class="option-reasoning" style="border-color:${color}22;background:${color}04">
-          <strong style="color:${color}">WHY THIS OPTION:</strong> ${r.reasoning}<br><br>
-          <strong style="color:var(--y)">⚠ RISK:</strong> ${r.risk || "N/A"}<br><br>
-          <strong style="color:var(--b)">📋 IF THIS FAILS:</strong> ${r.strategy || "Fall back to Option " + (opt.rank + 1)}
-        </div>` : ""}
-
-        ${conflicts.length ? `<div style="margin-top:8px;padding:8px;background:rgba(255,60,110,0.06);border:1px solid rgba(255,60,110,0.2);border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--r)">
-          ⚠ CONFLICTS DETECTED: ${conflicts.map(c => `${c[0].courseCode} ↔ ${c[1].courseCode}`).join(", ")}
-        </div>` : ""}
-
-        <button class="select-option-btn" style="border-color:${color};color:${color}" onclick="selectOption(${opt.rank}, event)">
-          ✓ SELECT THIS OPTION AS PRIMARY
-        </button>
-      </div>
+function renderOptionsMessage(options) {
+  let html = `<strong>🔮 Found Routines:</strong><div class="options-grid">`;
+  options.forEach(opt => {
+    html += `<div class="option-card open" style="padding:15px">
+      <strong>OPTION ${opt.rank}</strong><br>
+      ${opt.combo.map(s => `${s.courseCode} §${s.sectionName} — ${sectionDays(s)} ${sectionTime(s)}`).join("<br>")}
+      <button class="select-option-btn" onclick="selectOption(${opt.rank})">SELECT</button>
     </div>`;
   });
-
   html += `</div>`;
-
   addBotMessage(html);
-
-  // Store for wishlist
-  window._lastOptions = options;
 }
 
-function renderMiniRoutine(combo, color) {
-  const DAYS = ["S","M","T","W","R"];
-  const DAY_NAMES = {S:"Sun",M:"Mon",T:"Tue",W:"Wed",R:"Thu"};
-  const SLOTS = ["08:00","09:30","11:00","12:30","14:00","15:30","17:00","18:30"];
-
-  const map = {};
-  DAYS.forEach(d => { map[d] = {}; SLOTS.forEach(t => map[d][t] = null); });
-  combo.forEach(s => {
-    const days = sectionDays(s);
-    const time = sectionTime(s);
-    if (!days || !time) return;
-    const slot = SLOTS.find(t => time.startsWith(t));
-    if (!slot) return;
-    [...days].forEach(d => { if (map[d]) map[d][slot] = s; });
-  });
-
-  // Find active slots
-  const activeSlots = SLOTS.filter(t => DAYS.some(d => map[d][t]));
-  if (!activeSlots.length) return "";
-
-  let html = `<div class="mini-routine"><table class="mini-table"><thead><tr>
-    <th>TIME</th>${DAYS.map(d => `<th>${DAY_NAMES[d]}</th>`).join("")}
-  </tr></thead><tbody>`;
-
-  activeSlots.forEach(t => {
-    html += `<tr><td style="background:rgba(0,0,0,0.3);color:var(--muted2);font-size:8px;padding:3px 4px;white-space:nowrap">${formatTime(t)}</td>`;
-    DAYS.forEach(d => {
-      const s = map[d][t];
-      if (s) {
-        html += `<td><div class="mini-block" style="background:${color}15;border:1px solid ${color}33;color:${color}">
-          <div style="font-weight:600">${s.courseCode}</div>
-          <div style="opacity:0.6">§${s.sectionName}</div>
-        </div></td>`;
-      } else {
-        html += `<td style="color:var(--border2)">·</td>`;
-      }
-    });
-    html += `</tr>`;
-  });
-
-  html += `</tbody></table></div>`;
-  return html;
+function selectOption(rank) {
+  addBotMessage(`✅ Option ${rank} selected.`);
 }
 
-function detectConflictsInCombo(combo) {
-  const conflicts = [];
-  for (let i = 0; i < combo.length; i++)
-    for (let j = i+1; j < combo.length; j++)
-      if (hasConflict(combo[i], combo[j])) conflicts.push([combo[i], combo[j]]);
-  return conflicts;
-}
-
-function toggleOption(rank) {
-  const card = document.getElementById(`optCard-${rank}`);
-  card.classList.toggle("open");
-}
-
-function selectOption(rank, e) {
-  e.stopPropagation();
-  selectedOption = (window._lastOptions || []).find(o => o.rank === rank);
-  document.querySelectorAll(".option-card").forEach(c => c.classList.remove("selected"));
-  document.getElementById(`optCard-${rank}`)?.classList.add("selected");
-  generateWishlist(selectedOption);
-
-  addBotMessage(`✅ Option ${rank} selected as your <strong>PRIMARY</strong> routine.<br><br>
-Your wishlist has been generated in the left panel. <br><br>
-<strong>Next steps:</strong><br>
-<span class="highlight">1.</span> Copy your wishlist and submit during the Wishlist Event<br>
-<span class="highlight">2.</span> During Phase 1 → try to add your primary sections on Connect<br>
-<span class="highlight">3.</span> If a section is full → move to Option ${rank === 1 ? 2 : rank+1}<br>
-<span class="highlight">4.</span> <span class="warn">NEVER click Confirm until you're 100% happy with your schedule</span>`);
-}
-
-// ── WISHLIST EXPORT ────────────────────────────────────────
-function generateWishlist(option) {
-  if (!option) return;
-  const lines = ["📋 WISHLIST — " + document.getElementById("semBadge").textContent, ""];
-  lines.push("PRIMARY SECTIONS:");
-  option.combo.forEach(s => {
-    lines.push(`  ${s.courseCode} · Section ${s.sectionName} · ${sectionFaculty(s).substring(0,25)} · ${sectionDays(s)||'?'} ${formatTime(sectionTime(s))} · ${availableSeats(s)} seats avail`);
-  });
-
-  const totalCr = option.combo.reduce((s, c) => s + (c.courseCredit || 0), 0);
-  lines.push(`\nTotal Credits: ${totalCr}`);
-  lines.push(`\nGenerated by BRACU SeatSniper`);
-
-  document.getElementById("wishlistBox").textContent = lines.join("\n");
-}
-
-function copyWishlist() {
-  const text = document.getElementById("wishlistBox").textContent;
-  if (!text || text.includes("Select a routine")) return;
-  navigator.clipboard.writeText(text).then(() => {
-    const btn = document.querySelector(".copy-btn");
-    btn.textContent = "✓ COPIED!";
-    btn.style.color = "var(--g)";
-    setTimeout(() => { btn.textContent = "📋 COPY WISHLIST"; btn.style.color = ""; }, 2000);
-  });
-}
-
-// ── CHAT ───────────────────────────────────────────────────
 async function sendChat() {
   const input = document.getElementById("chatInput");
   const msg = input.value.trim();
   if (!msg) return;
-
-  input.value = "";
-
-  // Add user message
   addUserMessage(msg);
-
-  // Build context for Claude
-  const dataContext = allSections.length
-    ? `Course data loaded: ${allSections.length} sections. Courses student wants: ${wantedCourses.join(", ") || "none set yet"}. Selected option: ${selectedOption ? JSON.stringify(selectedOption.combo.map(s => ({code: s.courseCode, sec: s.sectionName, faculty: sectionFaculty(s), time: sectionTime(s), seats: availableSeats(s)}))) : "none"}.`
-    : "No course data loaded yet.";
-
-  conversationHistory.push({ role: "user", content: msg });
-
-  const typingId = addTypingIndicator();
-
-  try {
-    const response = await fetch(`${PROXY_URL}/api/chat`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        max_tokens: 1000,
-        system: `You are SeatSniper, a BRACU academic advisor bot. ${dataContext}
-You help students plan their semester registration. Be concise, direct, and smart.
-CRITICAL: Never suggest clicking Confirm on BRACU Connect. Never perform any actions on Connect.
-You can answer questions about courses, sections, timing, faculty, seat availability, and registration strategy.
-Format responses in clean HTML using <strong>, <br>, and <span> tags when helpful.`,
-        messages: conversationHistory
-      })
-    });
-    const data = await response.json();
-    const reply = data.content?.map(c => c.text || "").join("") || "Sorry, I couldn't process that.";
-    conversationHistory.push({ role: "assistant", content: reply });
-    removeTypingIndicator(typingId);
-    addBotMessage(reply);
-  } catch(e) {
-    removeTypingIndicator(typingId);
-    addBotMessage(`<span class="danger">⚠ Connection error. Check your internet and try again.</span>`);
-  }
+  input.value = "";
+  const res = await fetch(`${PROXY_URL}/api/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ messages: [{ role: "user", content: msg }] })
+  });
+  const data = await res.json();
+  addBotMessage(data.content?.[0]?.text || "Ready.");
 }
 
-document.getElementById("chatInput").addEventListener("keydown", e => {
-  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendChat(); }
-});
-
-// ── CHAT UI HELPERS ────────────────────────────────────────
 function addBotMessage(html) {
   const area = document.getElementById("chatArea");
-  const div = document.createElement("div");
-  div.className = "msg sniper";
-  div.innerHTML = `<div class="msg-avatar">🔮</div><div class="msg-content">${html}</div>`;
-  area.appendChild(div);
+  area.innerHTML += `<div class="msg sniper"><div class="msg-avatar">🔮</div><div class="msg-content">${html}</div></div>`;
   area.scrollTop = area.scrollHeight;
 }
 
 function addUserMessage(text) {
   const area = document.getElementById("chatArea");
-  const div = document.createElement("div");
-  div.className = "msg user";
-  div.innerHTML = `<div class="msg-avatar">👤</div><div class="msg-content">${text}</div>`;
-  area.appendChild(div);
+  area.innerHTML += `<div class="msg user"><div class="msg-avatar">👤</div><div class="msg-content">${text}</div></div>`;
   area.scrollTop = area.scrollHeight;
 }
-
-function addTypingIndicator() {
-  const area = document.getElementById("chatArea");
-  const id = "typing-" + Date.now();
-  const div = document.createElement("div");
-  div.className = "msg sniper";
-  div.id = id;
-  div.innerHTML = `<div class="msg-avatar">🔮</div><div class="msg-content"><div class="typing-indicator"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div></div>`;
-  area.appendChild(div);
-  area.scrollTop = area.scrollHeight;
-  return id;
-}
-
-function removeTypingIndicator(id) {
-  document.getElementById(id)?.remove();
-}
-
-// ── INIT ───────────────────────────────────────────────────
-tryAutoLoad();
 </script>
 </body>
 </html>
